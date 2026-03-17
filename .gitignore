@@ -1,0 +1,82 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch model files (keep structure, ignore large model binaries)
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.pth
+models/*/pytorch_model.bin
+models/*/model.safetensors
+
+# Training artifacts and logs
+logs/
+wandb/
+tensorboard/
+runs/
+checkpoints/
+
+# Dataset files (exclude real data directory, keep demo structure)
+# Note: Real data excluded to keep repo code-only, demo-data included for reference
+data/
+data/*.csv
+data/train_v2/*.jpg
+data/train_v2/*.jpeg
+data/train_v2/*.png
+data/validation_v2/*.jpg
+data/validation_v2/*.jpeg
+data/validation_v2/*.png
+data/test_v2/*.jpg
+data/test_v2/*.jpeg
+data/test_v2/*.png
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
